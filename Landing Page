@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faeltwist — Handmade Pipe Cleaner Decor</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f9f7f4;
+    color: #4a4a4a;
+}
+
+.container {
+    max-width: 420px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.logo {
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: #d4a574;
+}
+
+.tagline {
+    font-size: 1rem;
+    color: #6b7280;
+    margin-top: 8px;
+}
+
+.cta-buttons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.btn {
+    padding: 15px;
+    border-radius: 999px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 500;
+    background: #e8d5c4;
+    color: #4a4a4a;
+    transition: all .25s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.btn:hover {
+    background: #d4a574;
+    transform: translateY(-2px);
+}
+
+.btn.secondary {
+    background: #f0e6d2;
+}
+
+.about {
+    text-align: center;
+    font-size: .9rem;
+    color: #6b7280;
+    margin-bottom: 28px;
+}
+
+.badges {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 36px;
+}
+
+.badge {
+    text-align: center;
+    font-size: .85rem;
+}
+
+.badge i {
+    color: #a8b5a0;
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+}
+
+.footer {
+    margin-top: auto;
+    text-align: center;
+    border-top: 1px solid #eadfd4;
+    padding-top: 18px;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    color: #a8b5a0;
+    font-size: 1.5rem;
+}
+
+.social-icons a:hover {
+    color: #d4a574;
+}
+
+.brand-note {
+    font-size: .75rem;
+    color: #6b7280;
+    margin-top: 8px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <section class="hero">
+        <h1 class="logo">Faeltwist</h1>
+        <p class="tagline">Cute handmade decor for cozy vibes ✨</p>
+    </section>
+
+    <section class="cta-buttons">
+        <a href="https://shopee.co.id/faeltwist" class="btn" target="_blank">🛒 Shop on Shopee</a>
+        <a href="https://wa.me/1234567890" class="btn secondary" target="_blank">💬 Order via WhatsApp</a>
+        <a href="#catalog" class="btn secondary">🎁 View Catalog</a>
+    </section>
+
+    <section class="about">
+        Handmade pipe cleaner decor crafted with love for your space.
+    </section>
+
+    <section class="badges">
+        <div class="badge"><i class="fa-regular fa-hand"></i><div>Handmade</div></div>
+        <div class="badge"><i class="fa-solid fa-palette"></i><div>Custom</div></div>
+        <div class="badge"><i class="fa-solid fa-gift"></i><div>Gift Ready</div></div>
+    </section>
+
+    <section id="catalog"></section>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="https://instagram.com/faeltwist" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com/@faeltwist" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <div class="brand-note">Handmade with love ✿ Faeltwist</div>
+    </footer>
+
+</div>
+</body>
+</html>
